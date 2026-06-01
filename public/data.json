@@ -1,0 +1,1523 @@
+{
+  "business": "OOTYGO TOUR SERVICES",
+
+  "day_types": {
+    "normal": "Weekdays (Monday to Friday)",
+    "mid": "Saturday & Sunday, 2–3 continuous holidays",
+    "busy": "School holidays, long holidays, more than 3 continuous holiday days",
+    "premium_separate": "Peak premium days with limited availability"
+  },
+
+ "rooms": {
+    "standard": {
+      "max_persons": 4,
+      "prices": {
+        "normal": 3000,
+        "mid": 3000,
+        "busy": 3000,
+        "premium_separate": {
+          "price": 5000,
+          "max_persons": 3
+        }
+      }
+    },
+    "luxury": {
+      "max_persons": 3,
+      "prices": {
+        "normal": 4000,
+        "mid": 4000,
+        "busy": 5500,
+        "premium_separate": {
+          "price": 8000,
+          "max_persons": 2
+        }
+      }
+    }
+  },  
+
+  "cab_local_sightseeing": {
+    "4+1": {
+      "type": "Car / Sedan",
+      "prices": {
+        "ooty": 2000,
+        "coonoor": 2000,
+        "pykara": 2000,
+        "mudumalai": 3000,
+        "kotagiri": 2500,
+        "avalanche": 2500
+      }
+    },
+    "7+1": {
+      "type": "SUV / MPV (Innova / Xylo)",
+      "prices": {
+        "ooty": 3000,
+        "coonoor": 4000,
+        "pykara": 4000,
+        "mudumalai": 5500,
+        "kotagiri": 4000,
+        "avalanche": 4000
+      }
+    },
+    "13+1": {
+      "type": "Tempo Traveller / Urbania",
+      "prices": {
+        "ooty": 4500,
+        "coonoor": 4500,
+        "pykara": 4500,
+        "mudumalai": 6000,
+        "kotagiri": 5000,
+        "avalanche": 4500
+      }
+    },
+    "22+1": {
+      "type": "Coach / Van",
+      "prices": {
+        "ooty": 5000,
+        "coonoor": 5500,
+        "pykara": 5500,
+        "mudumalai": 7500,
+        "kotagiri": 6500,
+        "avalanche": 6000
+      }
+    }
+  },
+
+  "pickup_drop": {
+    "note": "Prices are for one-way pickup or drop. Two-way price is double.",
+    "mysore": {
+      "4+1": 6000,
+      "7+1": 7500,
+      "13+1": 8000,
+      "22+1": 13000
+    },
+    "coimbatore": {
+      "4+1": 3500,
+      "7+1": 5000,
+      "13+1": 6000,
+      "22+1": 8000
+    },
+    "mettupalayam": {
+      "4+1": 2500,
+      "7+1": 3500,
+      "13+1": 4000,
+      "22+1": 5000
+    }
+  },
+
+  "bike_rent": {
+    "price_per_day": 500
+  },
+
+  "food": {
+    "breakfast": {
+      "basic": 80,
+      "standard": 150,
+      "ultimate": 200
+    },
+    "dinner": {
+      "basic": 150,
+      "standard": 250,
+      "ultimate": 350
+    }
+  },
+
+  "addons": {
+    "campfire": 1000,
+    "bed_decoration": 4000,
+    "candle_light_dinner": 1500,
+    "birthday_decoration": 5000
+  },
+
+  "bbq_grill": {
+    "bbq_per_kg": 800,
+    "grill_per_kg": 800,
+    "minimum_order_kg": 3
+  },
+
+  "commission": {
+    "percentage": 10,
+    "note": "All item prices + 10% company commission"
+  },
+"included_messages": {
+  "package": {
+    "title": "Tour Package Includes",
+    "includes": [
+      "Private cab for sightseeing and transfers",
+      "Pickup and drop service",
+      "Hill view stay accommodation",
+      "Breakfast and dinner",
+      "Sightseeing covering major tourist places",
+      "Campfire experience (subject to weather)"
+    ],
+    "excludes": [
+      "Lunch",
+      "Entry tickets",
+      "Personal expenses"
+    ],
+    "addons": [
+      "Toy Train Ride",
+      "BBQ / Grill",
+      "Candle Light Dinner",
+      "Photoshoot",
+      "Adventure Activities",
+      "Bed Decoration",
+      "Birthday Decoration"
+    ]
+  },
+
+  "cab": {
+    "title": "Cab Service Includes",
+    "includes": [
+      "Local sightseeing travel",
+      "Professional driver",
+      "Fuel included for selected route",
+      "Parking and toll charges extra if applicable",
+      "Vehicle options: 4+1, 7+1, 13+1, 22+1, Bike"
+    ],
+    "pickup_drop": [
+      "Pickup or drop available from Mysore, Coimbatore and Mettupalayam",
+      "One-way price applicable",
+      "For two-way, price will be double"
+    ]
+  },
+
+  "sightseeing": {
+    "title": "Sightseeing Coverage",
+    "places": [
+      "Ooty – Botanical Garden, Rose Garden, Ooty Lake, Doddabetta Peak",
+      "Coonoor – Sim’s Park, Lamb’s Rock, Dolphin’s Nose",
+      "Pykara – Pykara Lake, Waterfalls, Shooting Point",
+      "Mudumalai – Wildlife Safari, Elephant Camp",
+      "Kothagiri – Catherine Falls, Longwood Shola",
+      "Avalanchi – Avalanche Lake, Eco Trekking"
+    ]
+  },
+
+  "collab": {
+    "title": "Collaboration Opportunities",
+    "partners": [
+      "Property Owners – Homestays, cottages, resorts",
+      "Cab Operators – Local and outstation services",
+      "Social Media Influencers – Travel promotions"
+    ],
+    "benefits": [
+      "Free listing support",
+      "Verified customer leads",
+      "Transparent pricing model",
+      "Brand promotion support",
+      "Flexible working partnership"
+    ]
+  }
+},
+
+
+
+"faq":[
+  {
+    "keywords": ["ooty", "also known", "nickname", "queen"],
+    "answer": "Ooty is known as the Queen of Hill Stations."
+  },
+  {
+    "keywords": ["ooty", "which state", "located", "where"],
+    "answer": "Ooty is located in Tamil Nadu, India."
+  },
+  {
+    "keywords": ["official name", "real name", "udhagamandalam"],
+    "answer": "The official name of Ooty is Udhagamandalam."
+  },
+  {
+    "keywords": ["ooty", "famous", "known for", "special"],
+    "answer": "Ooty is famous for tea gardens, cool climate, lakes and scenic hill views."
+  },
+  {
+    "keywords": ["mountain range", "nilgiri hills", "range"],
+    "answer": "Ooty is part of the Nilgiri Hills."
+  },
+  {
+    "keywords": ["highest peak", "doddabetta"],
+    "answer": "Doddabetta Peak is the highest peak in Ooty."
+  },
+  {
+    "keywords": ["altitude", "height above sea level"],
+    "answer": "Ooty is about 2240 meters above sea level."
+  },
+  {
+    "keywords": ["climate", "weather", "temperature"],
+    "answer": "Ooty has a cool and pleasant climate most of the year."
+  },
+  {
+    "keywords": ["best time", "visit ooty", "season", "good time"],
+    "answer": "The best time to visit Ooty is from October to June."
+  },
+  {
+    "keywords": ["ooty lake", "boating", "lake famous"],
+    "answer": "Ooty Lake is famous for boating and scenic surroundings."
+  },
+  {
+    "keywords": ["railway", "train", "mettupalayam"],
+    "answer": "The Nilgiri Mountain Railway connects Ooty to Mettupalayam."
+  },
+  {
+    "keywords": ["unesco", "heritage", "nilgiri railway"],
+    "answer": "Yes, Nilgiri Mountain Railway is a UNESCO World Heritage Site."
+  },
+  {
+    "keywords": ["flowers", "rose garden", "plants"],
+    "answer": "Ooty is known for roses and exotic plants."
+  },
+  {
+    "keywords": ["botanical garden", "flower show"],
+    "answer": "The Botanical Garden is famous for rare plants and annual flower shows."
+  },
+  {
+    "keywords": ["national park", "mudumalai"],
+    "answer": "Mudumalai National Park is located near Ooty."
+  },
+  {
+    "keywords": ["wildlife", "animals", "elephants", "tigers"],
+    "answer": "Elephants, deer and sometimes tigers can be seen near Ooty."
+  },
+  {
+    "keywords": ["honeymoon", "romantic trip", "couple trip"],
+    "answer": "Yes, Ooty is a popular honeymoon destination."
+  },
+  {
+    "keywords": ["summer temperature", "summer climate"],
+    "answer": "Summer temperature in Ooty ranges between 15 to 25 degree Celsius."
+  },
+  {
+    "keywords": ["industry", "economic activity", "main business"],
+    "answer": "Tourism and tea production are the main industries in Ooty."
+  },
+  {
+    "keywords": ["buy in ooty", "shopping", "famous items"],
+    "answer": "Homemade chocolates and Nilgiri tea are famous in Ooty."
+  },
+  {
+    "keywords": ["how many days", "ideal days", "trip duration"],
+    "answer": "Two to three days are ideal for an Ooty trip."
+  },
+  {
+    "keywords": ["package includes", "tour package", "included in package"],
+    "answer": "Most Ooty packages include stay, sightseeing, private cab and meals."
+  },
+  {
+    "keywords": ["private cab included", "cab in package"],
+    "answer": "Yes, many packages include private cab service."
+  },
+  {
+    "keywords": ["breakfast included", "meal included"],
+    "answer": "Yes, breakfast and dinner are usually included in packages."
+  },
+  {
+    "keywords": ["entry tickets included", "ticket included"],
+    "answer": "Entry tickets are usually not included in tour packages."
+  }
+
+  ,
+  {
+    "keywords": ["package price", "cost of package", "tour cost", "price start"],
+    "answer": "Ooty tour packages start from budget range and vary based on duration and hotel type."
+  },
+  {
+    "keywords": ["ootygo", "company name", "travel company"],
+    "answer": "OotyGo is a travel service company providing complete Ooty tour packages."
+  },
+  {
+    "keywords": ["ootygo services", "what does ootygo provide"],
+    "answer": "OotyGo provides packages including stay, private cab, sightseeing and meals."
+  },
+  {
+    "keywords": ["ootygo private cab", "ootygo cab service"],
+    "answer": "OotyGo offers private cab services for sightseeing and pickup/drop."
+  },
+  {
+    "keywords": ["ootygo couple package", "couple package details"],
+    "answer": "OotyGo couple packages include private cab, hill-view stay, sightseeing, meals and campfire."
+  },
+  {
+    "keywords": ["ootygo family package", "friends family package"],
+    "answer": "OotyGo friends and family packages are suitable for 3 to 5 members with private travel."
+  },
+  {
+    "keywords": ["ootygo private group", "group package"],
+    "answer": "OotyGo private group package is ideal for 6 or more members."
+  },
+  {
+    "keywords": ["customizable package", "custom package"],
+    "answer": "OotyGo customizable package allows flexible stay, cab and sightseeing choices."
+  },
+  {
+    "keywords": ["campfire included", "bonfire included"],
+    "answer": "Yes, campfire is included in most OotyGo packages."
+  },
+  {
+    "keywords": ["lunch included", "lunch package"],
+    "answer": "Lunch is usually not included unless selected as an add-on."
+  },
+  {
+    "keywords": ["candle light dinner", "romantic dinner"],
+    "answer": "Candle light dinner is available as an add-on for couples."
+  },
+  {
+    "keywords": ["toy train", "nilgiri toy train"],
+    "answer": "Toy train ride from Mettupalayam to Ooty is a popular experience."
+  },
+  {
+    "keywords": ["coimbatore to ooty", "distance from coimbatore"],
+    "answer": "Ooty is about 88 km from Coimbatore."
+  },
+  {
+    "keywords": ["mettupalayam to ooty", "distance from mettupalayam"],
+    "answer": "Ooty is about 46 km from Mettupalayam."
+  },
+  {
+    "keywords": ["bangalore to ooty distance"],
+    "answer": "Ooty is approximately 270 km from Bangalore."
+  },
+  {
+    "keywords": ["road condition", "travel by road"],
+    "answer": "Ooty is well connected by scenic hill roads with hairpin bends."
+  },
+  {
+    "keywords": ["hairpin bends", "how many bends"],
+    "answer": "There are 36 hairpin bends on the road from Mettupalayam to Ooty."
+  },
+  {
+    "keywords": ["pykara lake", "pykara falls"],
+    "answer": "Pykara is famous for its lake, waterfalls and boat house."
+  },
+  {
+    "keywords": ["coonoor attractions", "coonoor sightseeing"],
+    "answer": "Coonoor is known for Sim’s Park, Dolphin’s Nose and tea estates."
+  },
+  {
+    "keywords": ["dolphins nose", "view point coonoor"],
+    "answer": "Dolphin’s Nose is a famous viewpoint in Coonoor."
+  },
+  {
+    "keywords": ["avalanche lake", "avalanche"],
+    "answer": "Avalanche Lake is known for eco-tourism and scenic beauty."
+  },
+  {
+    "keywords": ["mudumalai safari", "wildlife safari"],
+    "answer": "Mudumalai offers wildlife safari experiences."
+  },
+  {
+    "keywords": ["tea factory", "tea museum"],
+    "answer": "Ooty Tea Factory shows tea processing and offers tea tasting."
+  },
+  {
+    "keywords": ["ooty shopping", "markets in ooty"],
+    "answer": "Ooty markets are famous for chocolates, tea and handmade items."
+  },
+  {
+    "keywords": ["ootygo booking", "how to book ootygo"],
+    "answer": "You can book OotyGo packages directly through their website or WhatsApp confirmation."
+  }
+  ,
+  {
+    "keywords": ["ooty weather", "weather in ooty"],
+    "answer": "Ooty has cool and pleasant weather throughout the year."
+  },
+  {
+    "keywords": ["ooty temperature summer"],
+    "answer": "Summer temperature in Ooty ranges between 15°C and 25°C."
+  },
+  {
+    "keywords": ["ooty temperature winter"],
+    "answer": "Winter temperature in Ooty can drop to around 5°C."
+  },
+  {
+    "keywords": ["snow in ooty", "does ooty have snow"],
+    "answer": "Ooty does not receive snowfall but can be very cold in winter."
+  },
+  {
+    "keywords": ["ooty lake boating", "boating in ooty"],
+    "answer": "Boating at Ooty Lake is one of the most popular activities."
+  },
+  {
+    "keywords": ["doddabetta peak height"],
+    "answer": "Doddabetta Peak is the highest point in the Nilgiris at 2,637 meters."
+  },
+  {
+    "keywords": ["botanical garden details"],
+    "answer": "Ooty Botanical Garden features exotic plants and a fossil tree trunk."
+  },
+  {
+    "keywords": ["rose garden ooty"],
+    "answer": "Ooty Rose Garden has thousands of rose varieties."
+  },
+  {
+    "keywords": ["ooty honeymoon", "honeymoon destination"],
+    "answer": "Ooty is a popular honeymoon destination due to its romantic climate."
+  },
+  {
+    "keywords": ["ootygo honeymoon package"],
+    "answer": "OotyGo offers special couple and honeymoon packages with romantic add-ons."
+  },
+  {
+    "keywords": ["ooty trekking"],
+    "answer": "Ooty offers trekking trails like Doddabetta and Avalanche."
+  },
+  {
+    "keywords": ["ooty photography spots"],
+    "answer": "Popular photography spots include Tea Gardens, Pykara and Coonoor viewpoints."
+  },
+  {
+    "keywords": ["ooty tea"],
+    "answer": "Ooty is famous for Nilgiri tea."
+  },
+  {
+    "keywords": ["ooty chocolates"],
+    "answer": "Homemade chocolates are very popular in Ooty."
+  },
+  {
+    "keywords": ["ooty altitude"],
+    "answer": "Ooty is located at an altitude of about 2,240 meters above sea level."
+  },
+  {
+    "keywords": ["ooty full form"],
+    "answer": "Ooty is short for Udhagamandalam."
+  },
+  {
+    "keywords": ["udagamandalam meaning"],
+    "answer": "Udhagamandalam is the official name of Ooty."
+  },
+  {
+    "keywords": ["ootygo about", "about ootygo"],
+    "answer": "OotyGo is a travel service focused on providing organized and private Ooty tour experiences."
+  },
+  {
+    "keywords": ["ootygo contact"],
+    "answer": "You can contact OotyGo through their official website or WhatsApp booking link."
+  },
+  {
+    "keywords": ["ootygo website"],
+    "answer": "OotyGo official website provides details about packages and services."
+  },
+  {
+    "keywords": ["ootygo pickup"],
+    "answer": "OotyGo provides pickup and drop from Coimbatore and nearby locations."
+  },
+  {
+    "keywords": ["ootygo sightseeing"],
+    "answer": "OotyGo sightseeing covers major attractions in Ooty and nearby areas."
+  },
+  {
+    "keywords": ["ootygo campfire"],
+    "answer": "Campfire is included in most OotyGo packages."
+  },
+  {
+    "keywords": ["ootygo breakfast"],
+    "answer": "Breakfast is included in standard OotyGo packages."
+  },
+  {
+    "keywords": ["ootygo dinner"],
+    "answer": "Dinner is included in most OotyGo packages."
+  },
+  {
+    "keywords": ["ootygo cancellation"],
+    "answer": "Cancellation policies depend on the booking terms. Please contact OotyGo directly."
+  },
+  {
+    "keywords": ["ootygo refund"],
+    "answer": "Refund eligibility depends on the cancellation timing and package terms."
+  },
+  {
+    "keywords": ["ootygo payment"],
+    "answer": "OotyGo accepts advance payment to confirm bookings."
+  },
+  {
+    "keywords": ["ootygo whatsapp"],
+    "answer": "OotyGo booking confirmation is processed through WhatsApp."
+  },
+  {
+    "keywords": ["ootygo private stay"],
+    "answer": "OotyGo offers private hill-view stays for customers."
+  },
+  {
+    "keywords": ["ootygo luxury room"],
+    "answer": "Luxury rooms are available with higher comfort and fewer occupancy limits."
+  },
+  {
+    "keywords": ["ootygo standard room"],
+    "answer": "Standard rooms can accommodate up to 4 persons."
+  },
+  {
+    "keywords": ["ootygo group travel"],
+    "answer": "OotyGo offers group travel packages for families and corporate teams."
+  },
+  {
+    "keywords": ["ootygo itinerary"],
+    "answer": "OotyGo provides structured 2D 1N, 3D 2N and 4D 3N itineraries."
+  },
+  {
+    "keywords": ["ootygo custom trip"],
+    "answer": "Custom trips can be arranged based on customer preferences."
+  },
+  {
+    "keywords": ["ooty monsoon"],
+    "answer": "Monsoon in Ooty occurs from June to September."
+  },
+  {
+    "keywords": ["ooty summer season"],
+    "answer": "Summer season in Ooty is from March to June."
+  },
+  {
+    "keywords": ["ooty winter season"],
+    "answer": "Winter season in Ooty is from October to February."
+  },
+  {
+    "keywords": ["ooty local food"],
+    "answer": "Ooty local food includes South Indian cuisine and homemade chocolates."
+  },
+  {
+    "keywords": ["ooty tea estates"],
+    "answer": "Ooty is surrounded by beautiful tea estates."
+  },
+  {
+    "keywords": ["ooty railway"],
+    "answer": "Nilgiri Mountain Railway connects Mettupalayam to Ooty."
+  },
+  {
+    "keywords": ["ooty unesco"],
+    "answer": "Nilgiri Mountain Railway is a UNESCO World Heritage site."
+  },
+  {
+    "keywords": ["ooty wildlife"],
+    "answer": "Mudumalai National Park near Ooty is known for wildlife."
+  },
+  {
+    "keywords": ["ooty festival"],
+    "answer": "Ooty Summer Festival is celebrated every year."
+  },
+  {
+    "keywords": ["ooty flower show"],
+    "answer": "The Flower Show in Botanical Garden is a major attraction."
+  },
+  {
+    "keywords": ["ooty botanical garden fossil"],
+    "answer": "Botanical Garden has a fossil tree trunk estimated to be 20 million years old."
+  },
+  {
+    "keywords": ["ootygo trust"],
+    "answer": "OotyGo aims to provide safe and reliable travel experiences."
+  },
+  {
+    "keywords": ["ootygo verified"],
+    "answer": "OotyGo ensures verified stays and professional drivers."
+  },
+  {
+    "keywords": ["ootygo experience"],
+    "answer": "OotyGo focuses on delivering comfortable and memorable Ooty trips."
+  },
+  {
+    "keywords": ["why choose ootygo"],
+    "answer": "Choose OotyGo for private cab, verified stay, structured itinerary and WhatsApp support."
+  },
+  {
+  "keywords": ["standard room price", "standard room cost"],
+  "answer": "Standard room price depends on day type: Normal ₹1500, Mid ₹2000, Busy ₹3000."
+},
+{
+  "keywords": ["luxury room price", "luxury room cost"],
+  "answer": "Luxury room price depends on day type: Normal ₹3000, Mid ₹4000, Busy ₹5000."
+},
+{
+  "keywords": ["4+1 cab price", "sedan cab price"],
+  "answer": "4+1 cab local sightseeing price starts from ₹2000 depending on location."
+},
+{
+  "keywords": ["7+1 cab price", "innova price"],
+  "answer": "7+1 cab price starts from ₹3000 depending on sightseeing location."
+},
+{
+  "keywords": ["pickup price coimbatore"],
+  "answer": "Pickup from Coimbatore starts from ₹3500 for 4+1 vehicle."
+}
+,{
+  "keywords": ["how to confirm booking", "confirm package"],
+  "answer": "You can confirm your booking through WhatsApp after selecting your package."
+},
+{
+  "keywords": ["advance payment", "booking advance"],
+  "answer": "Advance payment is required to confirm your booking."
+},
+{
+  "keywords": ["last minute booking"],
+  "answer": "Last minute bookings are subject to room and cab availability."
+}
+,
+{
+  "keywords": ["is ootygo safe", "safe to book"],
+  "answer": "Yes, OotyGo provides verified stays and professional drivers."
+},
+{
+  "keywords": ["driver details", "cab driver"],
+  "answer": "All drivers are experienced and familiar with Ooty routes."
+},
+{
+  "keywords": ["hidden charges"],
+  "answer": "There are no hidden charges. Parking and toll are charged separately if applicable."
+}
+,{
+  "keywords": ["difference between standard and luxury room"],
+  "answer": "Standard rooms accommodate 4 persons. Luxury rooms offer higher comfort and allow up to 3 persons."
+},
+{
+  "keywords": ["which package is best"],
+  "answer": "Couple package is ideal for 2 members. Friends & Family suits 3-5 members. Private group is best for 6+ members."
+}
+,{
+  "keywords": ["cheap ooty package", "budget trip", "low budget"],
+  "answer": "OotyGo offers budget-friendly packages starting from affordable per-person pricing."
+}
+,{
+  "keywords": ["peak season price", "holiday price"],
+  "answer": "During busy season and holidays, prices may be higher due to demand."
+},
+{
+  "keywords": ["off season discount"],
+  "answer": "Special offers may be available during off-season months."
+}
+,{
+  "keywords": ["2 day ooty package"],
+  "answer": "OotyGo offers 2D 1N packages including stay, cab and sightseeing."
+},
+{
+  "keywords": ["3 day ooty package"],
+  "answer": "3D 2N packages include extended sightseeing and comfortable stay."
+}
+,{
+  "keywords": ["how to reach ooty"],
+  "answer": "You can reach Ooty by road from Coimbatore or by Nilgiri Mountain Railway from Mettupalayam."
+},
+{
+  "keywords": ["nearest airport to ooty"],
+  "answer": "The nearest airport to Ooty is Coimbatore International Airport."
+}
+,{
+  "keywords": ["what is included in ootygo package"],
+  "answer": "OotyGo package includes private cab, pickup and drop, hill-view stay, breakfast, dinner, sightseeing and campfire."
+},
+{
+  "keywords": ["what is excluded in package"],
+  "answer": "Lunch, entry tickets and personal expenses are not included in the package."
+},
+{
+  "keywords": ["does package include pickup and drop"],
+  "answer": "Yes, OotyGo packages include pickup and drop service."
+},
+{
+  "keywords": ["is sightseeing included in package"],
+  "answer": "Yes, major sightseeing places are included in OotyGo packages."
+},
+{
+  "keywords": ["is campfire included in package"],
+  "answer": "Yes, campfire is included in most OotyGo packages subject to weather."
+}
+,{
+  "keywords": ["how many people can stay in standard room"],
+  "answer": "Standard room can accommodate up to 4 persons."
+},
+{
+  "keywords": ["how many people can stay in luxury room"],
+  "answer": "Luxury room can accommodate up to 3 persons."
+},
+{
+  "keywords": ["what is premium separate day price"],
+  "answer": "Premium separate days have higher pricing with limited occupancy."
+},
+{
+  "keywords": ["do rooms have hill view"],
+  "answer": "OotyGo offers hill-view stay accommodation."
+}
+,{
+  "keywords": ["what are cab options available"],
+  "answer": "Available cab options are 4+1, 7+1, 13+1, 22+1 and Bike rental."
+},
+{
+  "keywords": ["does cab include fuel"],
+  "answer": "Fuel is included for selected sightseeing route."
+},
+{
+  "keywords": ["are parking and toll included"],
+  "answer": "Parking and toll charges are extra if applicable."
+},
+{
+  "keywords": ["can"," i choose"," cab type"],
+  "answer": "Yes, you can choose your preferred cab type based on group size."
+}
+,{
+  "keywords": ["is pickup available from mysore"],
+  "answer": "Yes, pickup and drop service is available from Mysore."
+},
+{
+  "keywords": ["is pickup available from coimbatore"],
+  "answer": "Yes, pickup and drop service is available from Coimbatore."
+},
+{
+  "keywords": ["is pickup available from mettupalayam"],
+  "answer": "Yes, pickup and drop service is available from Mettupalayam."
+},
+{
+  "keywords": ["is pickup price one way"],
+  "answer": "Pickup and drop prices are for one-way. Two-way cost is double."
+}
+,{
+  "keywords": ["what food options available"],
+  "answer": "Breakfast and dinner options are available in basic, standard and ultimate categories."
+},
+{
+  "keywords": ["is lunch included in package"],
+  "answer": "Lunch is not included unless selected as an add-on."
+},
+{
+  "keywords": ["what is breakfast price"],
+  "answer": "Breakfast starts from ₹80 depending on category."
+},
+{
+  "keywords": ["what is dinner price"],
+  "answer": "Dinner starts from ₹150 depending on category."
+}
+,{
+  "keywords": ["what add ons available"],
+  "answer": "Available add-ons include BBQ, grill, candle light dinner, bed decoration and birthday decoration."
+},
+{
+  "keywords": ["what is candle light dinner price"],
+  "answer": "Candle light dinner add-on price is ₹1500."
+},
+{
+  "keywords": ["what is campfire price"],
+  "answer": "Campfire add-on price is ₹1000."
+},
+{
+  "keywords": ["what is bed decoration price"],
+  "answer": "Bed decoration add-on price is ₹4000."
+},
+{
+  "keywords": ["what is birthday decoration price"],
+  "answer": "Birthday decoration add-on price is ₹5000."
+}
+,{
+  "keywords": ["what is bbq price per kg"],
+  "answer": "BBQ price is ₹800 per kg with minimum 3 kg order."
+},
+{
+  "keywords": ["what is grill price per kg"],
+  "answer": "Grill price is ₹800 per kg with minimum 3 kg order."
+},
+{
+  "keywords": ["minimum bbq order"],
+  "answer": "Minimum BBQ or grill order is 3 kg."
+}
+,{
+  "keywords": ["bike rent price per day"],
+  "answer": "Bike rental price is ₹500 per day."
+},
+{
+  "keywords": ["is bike rental available"],
+  "answer": "Yes, bike rental is available at ₹500 per day."
+}
+,{
+  "keywords": ["is there company commission"],
+  "answer": "All item prices include 10% company commission."
+}
+,{
+  "keywords": ["how to partner with ootygo"],
+  "answer": "Property owners, cab operators and influencers can collaborate with OotyGo."
+},
+{
+  "keywords": ["benefits of collaboration"],
+  "answer": "Benefits include free listing support, verified leads and brand promotion."
+}
+,{
+  "keywords": ["best package for 2 people"],
+  "answer": "Couples package is ideal for 2 members with private cab and romantic add-ons."
+},
+{
+  "keywords": ["best package for family"],
+  "answer": "Friends & Family package is suitable for 3 to 5 members."
+},
+{
+  "keywords": ["best package for group"],
+  "answer": "Private group package is ideal for 6 or more members."
+}
+,{
+    "keywords": ["tell me about ooty"],
+    "answer": "Ooty is a popular hill station in Tamil Nadu known for cool climate, tea gardens, lakes and scenic views."
+  },
+  {
+    "keywords": ["what is ooty famous for"],
+    "answer": "Ooty is famous for tea gardens, cool weather, lakes, botanical gardens and hill views."
+  },
+  {
+    "keywords": ["why is ooty called queen"],
+    "answer": "Ooty is called the Queen of Hill Stations because of its natural beauty and pleasant climate."
+  },
+  {
+    "keywords": ["where is ooty located", "which state is ooty in"],
+    "answer": "Ooty is located in Tamil Nadu, India."
+  },
+  {
+    "keywords": ["real name of ooty", "official name of ooty"],
+    "answer": "The official name of Ooty is Udhagamandalam."
+  },
+  {
+    "keywords": ["altitude of ooty"],
+    "answer": "Ooty is located at an altitude of about 2,240 meters above sea level."
+  },
+  {
+    "keywords": ["climate in ooty"],
+    "answer": "Ooty has a cool and pleasant climate throughout most of the year."
+  },
+  {
+    "keywords": ["does ooty have snowfall"],
+    "answer": "Ooty does not receive snowfall but winters can be very cold."
+  },
+  {
+    "keywords": ["best time to visit ooty"],
+    "answer": "The best time to visit Ooty is from October to June."
+  },
+  {
+    "keywords": ["is ooty good in summer"],
+    "answer": "Yes, Ooty is very pleasant in summer with temperatures between 15°C and 25°C."
+  },
+  {
+    "keywords": ["is ooty good in winter"],
+    "answer": "Yes, Ooty is beautiful in winter but temperatures can drop to around 5°C."
+  },
+  {
+    "keywords": ["how many days for ooty trip"],
+    "answer": "Two to three days are ideal for an Ooty trip."
+  },
+  {
+    "keywords": ["is ooty good for honeymoon"],
+    "answer": "Yes, Ooty is a popular honeymoon destination due to its romantic climate."
+  },
+  {
+    "keywords": ["is ooty good for family trip"],
+    "answer": "Yes, Ooty is suitable for family trips with sightseeing and relaxing atmosphere."
+  },
+  {
+    "keywords": ["top tourist attractions in ooty", "sightseeing places in ooty", "must visit places in ooty"],
+    "answer": "Top attractions include Botanical Garden, Rose Garden, Ooty Lake and Doddabetta Peak."
+  },
+  {
+    "keywords": ["famous lakes in ooty"],
+    "answer": "Ooty Lake and Pykara Lake are famous lakes near Ooty."
+  },
+  {
+    "keywords": ["famous gardens in ooty"],
+    "answer": "Botanical Garden and Rose Garden are famous gardens in Ooty."
+  },
+
+  {
+    "keywords": ["places covered in ooty sightseeing"],
+    "answer": "Ooty sightseeing includes Botanical Garden, Rose Garden, Ooty Lake and Doddabetta Peak."
+  },
+  {
+    "keywords": ["coonoor sightseeing"],
+    "answer": "Coonoor sightseeing includes Sim’s Park, Lamb’s Rock and Dolphin’s Nose."
+  },
+  {
+    "keywords": ["what can i see in pykara"],
+    "answer": "Pykara includes Pykara Lake, waterfalls and shooting point."
+  },
+  {
+    "keywords": ["mudumalai safari included"],
+    "answer": "Mudumalai safari can be arranged as part of sightseeing."
+  },
+  {
+    "keywords": ["what is special in avalanche"],
+    "answer": "Avalanche Lake is known for eco-tourism and scenic beauty."
+  },
+
+  {
+    "keywords": ["cab types available"],
+    "answer": "Available cab options are 4+1, 7+1, 13+1 and 22+1 vehicles."
+  },
+  {
+    "keywords": ["4+1 cab price"],
+    "answer": "4+1 cab price in Ooty starts from ₹2000 for local sightseeing."
+  },
+  {
+    "keywords": ["7+1 cab price"],
+    "answer": "7+1 cab price in Ooty starts from ₹3000 for local sightseeing."
+  },
+  {
+    "keywords": ["tempo traveller price", "13+1 cab price"],
+    "answer": "13+1 Tempo Traveller price in Ooty starts from ₹4500."
+  },
+  {
+    "keywords": ["cab price for coonoor"],
+    "answer": "Cab price for Coonoor starts from ₹2000 for 4+1 vehicle."
+  },
+  {
+    "keywords": ["pickup from coimbatore"],
+    "answer": "Pickup and drop services are available from Coimbatore."
+  },
+  {
+    "keywords": ["pickup price from mysore"],
+    "answer": "Pickup price from Mysore starts from ₹6000 for 4+1 vehicle."
+  },
+
+  {
+    "keywords": ["standard room price"],
+    "answer": "Standard room price starts from ₹1500 on normal days."
+  },
+  {
+    "keywords": ["luxury room price"],
+    "answer": "Luxury room price starts from ₹3000 on normal days."
+  },
+  {
+    "keywords": ["standard room capacity"],
+    "answer": "Standard rooms can accommodate up to 4 persons."
+  },
+  {
+    "keywords": ["luxury room capacity"],
+    "answer": "Luxury rooms can accommodate up to 3 persons."
+  },
+  {
+    "keywords": ["breakfast included"],
+    "answer": "Yes, breakfast is included in most OotyGo packages."
+  },
+  {
+    "keywords": ["dinner included"],
+    "answer": "Yes, dinner is included in most OotyGo packages."
+  },
+
+  {
+    "keywords": ["what packages do you offer"],
+    "answer": "OotyGo offers Couples, Friends & Family, Private Group and Customizable packages."
+  },
+  {
+    "keywords": ["couples package price"],
+    "answer": "Couples package price starts from ₹8999 per person depending on duration."
+  },
+  {
+    "keywords": ["family package price"],
+    "answer": "Family package pricing depends on duration and number of members."
+  },
+  {
+    "keywords": ["private group package"],
+    "answer": "Private group package is ideal for 6 or more members."
+  },
+  {
+    "keywords": ["campfire included in package"],
+    "answer": "Yes, campfire is included in most OotyGo packages."
+  },
+  {
+    "keywords": ["is lunch included"],
+    "answer": "Lunch is usually not included unless selected as add-on."
+  },
+  {
+    "keywords": ["can i customize package"],
+    "answer": "Yes, OotyGo allows customizable packages based on preferences."
+  },
+
+  {
+    "keywords": ["candle light dinner"],
+    "answer": "Candle light dinner is available as an add-on for ₹1500."
+  },
+  {
+    "keywords": ["bed decoration cost"],
+    "answer": "Bed decoration is available at ₹4000."
+  },
+  {
+    "keywords": ["birthday decoration"],
+    "answer": "Birthday decoration is available at ₹5000."
+  },
+  {
+    "keywords": ["bbq price per kg"],
+    "answer": "BBQ costs ₹800 per kg with minimum 3 kg order."
+  },
+
+  {
+    "keywords": ["distance from coimbatore to ooty"],
+    "answer": "Ooty is about 88 km from Coimbatore."
+  },
+  {
+    "keywords": ["distance from bangalore to ooty"],
+    "answer": "Ooty is approximately 270 km from Bangalore."
+  },
+  {
+    "keywords": ["how many hairpin bends"],
+    "answer": "There are 36 hairpin bends on the road to Ooty."
+  },
+
+  {
+    "keywords": ["how to book ootygo package"],
+    "answer": "You can book OotyGo packages through website or WhatsApp confirmation."
+  },
+  {
+    "keywords": ["is advance payment required"],
+    "answer": "Yes, advance payment is required to confirm booking."
+  },
+  {
+    "keywords": ["cancellation policy"],
+    "answer": "Cancellation policy depends on booking terms. Please contact OotyGo."
+  },
+  {
+    "keywords": ["is ootygo trusted"],
+    "answer": "OotyGo aims to provide safe and reliable travel experiences."
+  },
+  {
+    "keywords": ["why choose ootygo"],
+    "answer": "Choose OotyGo for private cab, verified stay, structured itinerary and WhatsApp support."
+  },
+
+  {
+    "keywords": ["is ooty safe for family"],
+    "answer": "Yes, Ooty is considered safe for families."
+  },
+  {
+    "keywords": ["is ooty safe for couples"],
+    "answer": "Yes, Ooty is safe and popular for couples."
+  },
+  {
+    "keywords": ["best ooty itinerary", "3 day ooty trip plan"],
+    "answer": "A 3-day Ooty trip covers Ooty local sightseeing, Pykara and Coonoor."
+  },{
+  "keywords": ["sightseeing places in ooty", "places in ooty", "site seeing ooty", "ooty sightseeing"],
+  "answer": "Ooty sightseeing includes Botanical Garden, Rose Garden, Ooty Lake, Doddabetta Peak and Tea Factory."
+},
+  {
+    "keywords": ["ooty", "famous", "known", "special"],
+    "answer": "Ooty is famous for tea gardens, cool climate, lakes and scenic hill views."
+  },
+  {
+    "keywords": ["ooty", "queen", "hill", "stations"],
+    "answer": "Ooty is called the Queen of Hill Stations because of its natural beauty and pleasant climate."
+  },
+  {
+    "keywords": ["ooty", "located", "state", "where"],
+    "answer": "Ooty is located in Tamil Nadu, India."
+  },
+  {
+    "keywords": ["ooty", "real", "official", "name"],
+    "answer": "The official name of Ooty is Udhagamandalam."
+  },
+  {
+    "keywords": ["ooty", "altitude", "height"],
+    "answer": "Ooty is located at an altitude of about 2,240 meters above sea level."
+  },
+  {
+    "keywords": ["ooty", "climate", "weather"],
+    "answer": "Ooty has a cool and pleasant climate throughout most of the year."
+  },
+  {
+    "keywords": ["ooty", "snow", "snowfall"],
+    "answer": "Ooty does not receive snowfall but winters can be very cold."
+  },
+  {
+    "keywords": ["ooty", "best", "time", "visit"],
+    "answer": "The best time to visit Ooty is from October to June."
+  },
+  {
+    "keywords": ["ooty", "summer", "good"],
+    "answer": "Ooty is very pleasant in summer with temperatures between 15°C and 25°C."
+  },
+  {
+    "keywords": ["ooty", "winter", "good"],
+    "answer": "Ooty is beautiful in winter but temperatures can drop to around 5°C."
+  },
+  {
+    "keywords": ["ooty", "days", "trip", "duration"],
+    "answer": "Two to three days are ideal for an Ooty trip."
+  },
+  {
+    "keywords": ["ooty", "honeymoon", "couple"],
+    "answer": "Ooty is a popular honeymoon destination due to its romantic climate."
+  },
+  {
+    "keywords": ["ooty", "family", "trip"],
+    "answer": "Ooty is suitable for family trips with sightseeing and relaxing atmosphere."
+  },
+  {
+    "keywords": ["ooty", "sightseeing", "places", "attractions"],
+    "answer": "Top attractions include Botanical Garden, Rose Garden, Ooty Lake and Doddabetta Peak."
+  },
+  {
+    "keywords": ["ooty", "lakes"],
+    "answer": "Ooty Lake and Pykara Lake are famous lakes near Ooty."
+  },
+  {
+    "keywords": ["ooty", "gardens"],
+    "answer": "Botanical Garden and Rose Garden are famous gardens in Ooty."
+  },
+  {
+    "keywords": ["cab", "types", "available"],
+    "answer": "Available cab options are 4+1, 7+1, 13+1, 22+1 and Bike rental."
+  },
+  {
+    "keywords": ["4+1", "cab", "price"],
+    "answer": "4+1 cab price in Ooty starts from ₹2000 for local sightseeing."
+  },
+  {
+    "keywords": ["7+1", "cab", "price"],
+    "answer": "7+1 cab price in Ooty starts from ₹3000 for local sightseeing."
+  },
+  {
+    "keywords": ["13+1", "tempo", "traveller", "price"],
+    "answer": "13+1 Tempo Traveller price in Ooty starts from ₹4500."
+  },
+  {
+    "keywords": ["pickup", "coimbatore"],
+    "answer": "Pickup and drop services are available from Coimbatore."
+  },
+  {
+    "keywords": ["pickup", "mysore"],
+    "answer": "Pickup price from Mysore starts from ₹6000 for 4+1 vehicle."
+  },
+  {
+    "keywords": ["standard", "room", "price"],
+    "answer": "Standard room price starts from ₹1500 on normal days."
+  },
+  {
+    "keywords": ["luxury", "room", "price"],
+    "answer": "Luxury room price starts from ₹3000 on normal days."
+  },
+  {
+    "keywords": ["standard", "room", "capacity"],
+    "answer": "Standard rooms can accommodate up to 4 persons."
+  },
+  {
+    "keywords": ["luxury", "room", "capacity"],
+    "answer": "Luxury rooms can accommodate up to 3 persons."
+  },
+  {
+    "keywords": ["package", "included"],
+    "answer": "OotyGo package includes private cab, pickup and drop, hill-view stay, breakfast, dinner, sightseeing and campfire."
+  },
+  {
+    "keywords": ["package", "excluded"],
+    "answer": "Lunch, entry tickets and personal expenses are not included in the package."
+  },
+  {
+    "keywords": ["bbq", "price"],
+    "answer": "BBQ costs ₹800 per kg with minimum 3 kg order."
+  },
+  {
+    "keywords": ["bike", "rent", "price"],
+    "answer": "Bike rental price is ₹500 per day."
+  },
+  {
+    "keywords": ["book", "ootygo"],
+    "answer": "You can book OotyGo packages through website or WhatsApp confirmation."
+  },
+  {
+    "keywords": ["advance", "payment"],
+    "answer": "Advance payment is required to confirm booking."
+  },
+  {
+    "keywords": ["cancellation"],
+    "answer": "Cancellation policy depends on booking terms. Please contact OotyGo."
+  },
+  {
+    "keywords": ["ootygo", "trusted"],
+    "answer": "OotyGo aims to provide safe and reliable travel experiences."
+  }
+,
+  {
+    "keywords": ["ooty", "famous", "known", "special"],
+    "answer": "Ooty is famous for tea gardens, cool climate, lakes and scenic hill views."
+  },
+  {
+    "keywords": ["ooty", "queen", "hill", "stations"],
+    "answer": "Ooty is called the Queen of Hill Stations because of its natural beauty and pleasant climate."
+  },
+  {
+    "keywords": ["ooty", "located", "state", "where"],
+    "answer": "Ooty is located in Tamil Nadu, India."
+  },
+  {
+    "keywords": ["ooty", "real", "official", "name"],
+    "answer": "The official name of Ooty is Udhagamandalam."
+  },
+  {
+    "keywords": ["ooty", "altitude", "height"],
+    "answer": "Ooty is located at an altitude of about 2,240 meters above sea level."
+  },
+  {
+    "keywords": ["ooty", "climate", "weather"],
+    "answer": "Ooty has a cool and pleasant climate throughout most of the year."
+  },
+  {
+    "keywords": ["ooty", "snow", "snowfall"],
+    "answer": "Ooty does not receive snowfall but winters can be very cold."
+  },
+  {
+    "keywords": ["ooty", "best", "time", "visit"],
+    "answer": "The best time to visit Ooty is from October to June."
+  },
+  {
+    "keywords": ["ooty", "summer", "good"],
+    "answer": "Ooty is very pleasant in summer with temperatures between 15°C and 25°C."
+  },
+  {
+    "keywords": ["ooty", "winter", "good"],
+    "answer": "Ooty is beautiful in winter but temperatures can drop to around 5°C."
+  },
+  {
+    "keywords": ["ooty", "days", "trip", "duration"],
+    "answer": "Two to three days are ideal for an Ooty trip."
+  },
+  {
+    "keywords": ["ooty", "honeymoon", "couple"],
+    "answer": "Ooty is a popular honeymoon destination due to its romantic climate."
+  },
+  {
+    "keywords": ["ooty", "family", "trip"],
+    "answer": "Ooty is suitable for family trips with sightseeing and relaxing atmosphere."
+  },
+  {
+    "keywords": ["ooty", "sightseeing", "places", "attractions"],
+    "answer": "Top attractions include Botanical Garden, Rose Garden, Ooty Lake and Doddabetta Peak."
+  },
+  {
+    "keywords": ["ooty", "lakes"],
+    "answer": "Ooty Lake and Pykara Lake are famous lakes near Ooty."
+  },
+  {
+    "keywords": ["ooty", "gardens"],
+    "answer": "Botanical Garden and Rose Garden are famous gardens in Ooty."
+  },
+  {
+    "keywords": ["cab", "types", "available"],
+    "answer": "Available cab options are 4+1, 7+1, 13+1, 22+1 and Bike rental."
+  },
+  {
+    "keywords": ["4+1", "cab", "price"],
+    "answer": "4+1 cab price in Ooty starts from ₹2000 for local sightseeing."
+  },
+  {
+    "keywords": ["7+1", "cab", "price"],
+    "answer": "7+1 cab price in Ooty starts from ₹3000 for local sightseeing."
+  },
+  {
+    "keywords": ["13+1", "tempo", "traveller", "price"],
+    "answer": "13+1 Tempo Traveller price in Ooty starts from ₹4500."
+  },
+  {
+    "keywords": ["pickup", "coimbatore"],
+    "answer": "Pickup and drop services are available from Coimbatore."
+  },
+  {
+    "keywords": ["pickup", "mysore"],
+    "answer": "Pickup price from Mysore starts from ₹6000 for 4+1 vehicle."
+  },
+  {
+    "keywords": ["standard", "room", "price"],
+    "answer": "Standard room price starts from ₹1500 on normal days."
+  },
+  {
+    "keywords": ["luxury", "room", "price"],
+    "answer": "Luxury room price starts from ₹3000 on normal days."
+  },
+  {
+    "keywords": ["standard", "room", "capacity"],
+    "answer": "Standard rooms can accommodate up to 4 persons."
+  },
+  {
+    "keywords": ["luxury", "room", "capacity"],
+    "answer": "Luxury rooms can accommodate up to 3 persons."
+  },
+  {
+    "keywords": ["package", "included"],
+    "answer": "OotyGo package includes private cab, pickup and drop, hill-view stay, breakfast, dinner, sightseeing and campfire."
+  },
+  {
+    "keywords": ["package", "excluded"],
+    "answer": "Lunch, entry tickets and personal expenses are not included in the package."
+  },
+  {
+    "keywords": ["bbq", "price"],
+    "answer": "BBQ costs ₹800 per kg with minimum 3 kg order."
+  },
+  {
+    "keywords": ["bike", "rent", "price"],
+    "answer": "Bike rental price is ₹500 per day."
+  },
+  {
+    "keywords": ["book", "ootygo"],
+    "answer": "You can book OotyGo packages through website or WhatsApp confirmation."
+  },
+  {
+    "keywords": ["advance", "payment"],
+    "answer": "Advance payment is required to confirm booking."
+  },
+  {
+    "keywords": ["cancellation"],
+    "answer": "Cancellation policy depends on booking terms. Please contact OotyGo."
+  },
+  {
+    "keywords": ["ootygo", "trusted"],
+    "answer": "OotyGo aims to provide safe and reliable travel experiences."
+  }
+,
+  {
+    "keywords": ["ooty", "lake", "boating"],
+    "answer": "Ooty Lake is famous for boating and scenic surroundings."
+  },
+  {
+    "keywords": ["doddabetta", "peak", "highest"],
+    "answer": "Doddabetta Peak is the highest point in the Nilgiris at 2,637 meters."
+  },
+  {
+    "keywords": ["botanical", "garden", "ooty"],
+    "answer": "Botanical Garden in Ooty is famous for rare plants and annual flower shows."
+  },
+  {
+    "keywords": ["rose", "garden", "ooty"],
+    "answer": "Ooty Rose Garden has thousands of rose varieties."
+  },
+  {
+    "keywords": ["tea", "factory", "museum"],
+    "answer": "Ooty Tea Factory shows tea processing and offers tea tasting."
+  },
+  {
+    "keywords": ["nilgiri", "mountain", "railway"],
+    "answer": "Nilgiri Mountain Railway connects Mettupalayam to Ooty and is a UNESCO World Heritage site."
+  },
+  {
+    "keywords": ["distance", "coimbatore", "ooty"],
+    "answer": "Ooty is about 88 km from Coimbatore."
+  },
+  {
+    "keywords": ["distance", "bangalore", "ooty"],
+    "answer": "Ooty is approximately 270 km from Bangalore."
+  },
+  {
+    "keywords": ["hairpin", "bends", "ooty"],
+    "answer": "There are 36 hairpin bends on the road from Mettupalayam to Ooty."
+  },
+  {
+    "keywords": ["monsoon", "ooty"],
+    "answer": "Monsoon season in Ooty occurs from June to September."
+  },
+  {
+    "keywords": ["summer", "season", "ooty"],
+    "answer": "Summer season in Ooty is from March to June."
+  },
+  {
+    "keywords": ["winter", "season", "ooty"],
+    "answer": "Winter season in Ooty is from October to February."
+  },
+  {
+    "keywords": ["temperature", "may", "ooty"],
+    "answer": "Temperature in Ooty during May ranges between 15°C and 25°C."
+  },
+  {
+    "keywords": ["temperature", "december", "ooty"],
+    "answer": "Temperature in Ooty during December can drop to around 5°C."
+  },
+  {
+    "keywords": ["packages", "ootygo"],
+    "answer": "OotyGo offers Couples, Friends & Family, Private Group and Customizable packages."
+  },
+  {
+    "keywords": ["2d", "1n", "package"],
+    "answer": "2D 1N package includes stay, private cab, sightseeing, breakfast and dinner."
+  },
+  {
+    "keywords": ["3d", "2n", "package"],
+    "answer": "3D 2N package includes extended sightseeing and comfortable stay."
+  },
+  {
+    "keywords": ["4d", "3n", "package"],
+    "answer": "4D 3N package covers complete Ooty and nearby sightseeing."
+  },
+  {
+    "keywords": ["couples", "package", "price"],
+    "answer": "Couples package price starts from ₹8999 per person depending on duration."
+  },
+  {
+    "keywords": ["private", "group", "package"],
+    "answer": "Private group package is ideal for 6 or more members."
+  },
+  {
+    "keywords": ["friends", "family", "package"],
+    "answer": "Friends & Family package is suitable for 3 to 5 members."
+  },
+  {
+    "keywords": ["campfire", "included"],
+    "answer": "Campfire is included in most OotyGo packages subject to weather conditions."
+  },
+  {
+    "keywords": ["lunch", "included"],
+    "answer": "Lunch is not included unless selected as an add-on."
+  },
+  {
+    "keywords": ["candle", "light", "dinner"],
+    "answer": "Candle light dinner is available as an add-on for ₹1500."
+  },
+  {
+    "keywords": ["bed", "decoration", "price"],
+    "answer": "Bed decoration add-on price is ₹4000."
+  },
+  {
+    "keywords": ["birthday", "decoration", "price"],
+    "answer": "Birthday decoration add-on price is ₹5000."
+  },
+  {
+    "keywords": ["bbq", "minimum", "order"],
+    "answer": "Minimum BBQ or grill order is 3 kg."
+  },
+  {
+    "keywords": ["breakfast", "price"],
+    "answer": "Breakfast starts from ₹80 depending on category."
+  },
+  {
+    "keywords": ["dinner", "price"],
+    "answer": "Dinner starts from ₹150 depending on category."
+  },
+  {
+    "keywords": ["corporate", "trip"],
+    "answer": "OotyGo arranges corporate and team outing trips."
+  },
+  {
+    "keywords": ["school", "tour"],
+    "answer": "OotyGo arranges school and educational tours."
+  },
+  {
+    "keywords": ["college", "trip"],
+    "answer": "OotyGo arranges college group trips and packages."
+  },
+  {
+    "keywords": ["large", "group", "package"],
+    "answer": "Large group packages are available with 13+1 and 22+1 vehicles."
+  },
+  {
+    "keywords": ["cheap", "ooty", "package"],
+    "answer": "Budget-friendly Ooty packages are available based on duration and group size."
+  },
+  {
+    "keywords": ["luxury", "ooty", "package"],
+    "answer": "Luxury Ooty packages include premium stay and exclusive services."
+  },
+  {
+    "keywords": ["ooty", "safe"],
+    "answer": "Ooty is considered safe for families and couples."
+  },
+  {
+    "keywords": ["why", "choose", "ootygo"],
+    "answer": "Choose OotyGo for private cab, verified stay, structured itinerary and WhatsApp support."
+  },
+  {
+    "keywords": ["contact", "ootygo"],
+    "answer": "You can contact OotyGo through the official website or WhatsApp booking link."
+  },
+  {
+    "keywords": ["custom", "trip"],
+    "answer": "Custom trips can be arranged based on your preferences."
+  }
+
+
+
+
+]
+
+}
